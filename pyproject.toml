@@ -53,10 +53,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Guyue-Fangyuan-code/freesearchx"
-Repository = "https://github.com/Guyue-Fangyuan-code/freesearchx"
-Issues = "https://github.com/Guyue-Fangyuan-code/freesearchx/issues"
-Changelog = "https://github.com/Guyue-Fangyuan-code/freesearchx/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Alexios-M/freesearchx"
+Repository = "https://github.com/Alexios-M/freesearchx"
+Issues = "https://github.com/Alexios-M/freesearchx/issues"
+Changelog = "https://github.com/Alexios-M/freesearchx/blob/main/CHANGELOG.md"
 
 [project.scripts]
 freesearchx = "freesearchx:main"

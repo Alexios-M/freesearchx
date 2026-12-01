@@ -69,7 +69,7 @@ def _default_cache_dir() -> str:
 
 CACHE_DIR = _default_cache_dir()
 USER_AGENT = (
-    f"FreeSearchX/{__version__} (+https://github.com/Guyue-Fangyuan-code/freesearchx; research/CLI)"
+    f"FreeSearchX/{__version__} (+https://github.com/Alexios-M/freesearchx; research/CLI)"
 )
 REQUEST_TIMEOUT = 20
 MAX_FETCH_CHARS = 8000

@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
-[![CI](https://img.shields.io/github/actions/workflow/status/Guyue-Fangyuan-code/freesearchx/ci.yml?branch=main&label=CI)](https://github.com/Guyue-Fangyuan-code/freesearchx/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/Alexios-M/freesearchx/ci.yml?branch=main&label=CI)](https://github.com/Alexios-M/freesearchx/actions)
 
 免费的命令行 / AI 助手联网搜索、网页抓取与引用核实。无需 API key，无需注册。
 
@@ -41,7 +41,7 @@ $ freesearchx "python asyncio 教程"
 ## 安装
 
 ```bash
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git
+git clone https://github.com/Alexios-M/freesearchx.git
 cd freesearchx
 pip install -r requirements.txt
 pip install -e .
@@ -61,10 +61,10 @@ Claude Code 会从用户级 skills 目录加载个人 skill。把**整个仓库*
 
 ```bash
 # macOS / Linux
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git ~/.claude/skills/freesearchx
+git clone https://github.com/Alexios-M/freesearchx.git ~/.claude/skills/freesearchx
 
 # Windows（PowerShell）
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git "$env:USERPROFILE\.claude\skills\freesearchx"
+git clone https://github.com/Alexios-M/freesearchx.git "$env:USERPROFILE\.claude\skills\freesearchx"
 ```
 
 对应路径：

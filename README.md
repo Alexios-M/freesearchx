@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
-[![CI](https://img.shields.io/github/actions/workflow/status/Guyue-Fangyuan-code/freesearchx/ci.yml?branch=main&label=CI)](https://github.com/Guyue-Fangyuan-code/freesearchx/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/Alexios-M/freesearchx/ci.yml?branch=main&label=CI)](https://github.com/Alexios-M/freesearchx/actions)
 
 Free web search, page fetch, and citation checking for the terminal and AI coding tools. No API key, no signup.
 
@@ -41,7 +41,7 @@ Default flow is search first, then `--read` only what you need. Use `--deep` whe
 ## Install
 
 ```bash
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git
+git clone https://github.com/Alexios-M/freesearchx.git
 cd freesearchx
 pip install -r requirements.txt
 pip install -e .
@@ -61,10 +61,10 @@ Claude Code loads personal skills from your user skills directory. Clone or copy
 
 ```bash
 # macOS / Linux
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git ~/.claude/skills/freesearchx
+git clone https://github.com/Alexios-M/freesearchx.git ~/.claude/skills/freesearchx
 
 # Windows (PowerShell)
-git clone https://github.com/Guyue-Fangyuan-code/freesearchx.git "$env:USERPROFILE\.claude\skills\freesearchx"
+git clone https://github.com/Alexios-M/freesearchx.git "$env:USERPROFILE\.claude\skills\freesearchx"
 ```
 
 Equivalent paths:
